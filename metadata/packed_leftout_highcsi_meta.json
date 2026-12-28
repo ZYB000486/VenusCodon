@@ -1,0 +1,110 @@
+{
+  "banned_species_text": [
+    "pichia pastoris",
+    "komagataella phaffii",
+    "komagataella pastoris",
+    "saccharomyces cerevisiae"
+  ],
+  "created_unix": 1781110389.995134,
+  "high_csi_fraction": 0.1,
+  "high_csi_thresholds": {
+    "test": 0.8385679721832275,
+    "train": 0.8388215899467468,
+    "val": 0.838123083114624
+  },
+  "leftout_species": [
+    {
+      "clade_label": 0,
+      "clade_num_species": 109,
+      "local_label": "yHMPu5000041803_Metschnikowia_zizyphicola_SPADES.haplomerger2",
+      "records": 9189,
+      "species_id": "302",
+      "species_label": 302,
+      "species_name": "Metschnikowia ziziphicola",
+      "tokens": 2700338,
+      "tree_tip_id": "Metschnikowia_ziziphicola"
+    },
+    {
+      "clade_label": 1,
+      "clade_num_species": 75,
+      "local_label": "yHMPu5000041701_Candida_jeffriesii_SPADES.haplomerger2",
+      "records": 8976,
+      "species_id": "147",
+      "species_label": 147,
+      "species_name": "Spathaspora jeffriesii",
+      "tokens": 2739144,
+      "tree_tip_id": "Spathaspora_jeffriesii"
+    },
+    {
+      "clade_label": 2,
+      "clade_num_species": 74,
+      "local_label": "yHMPu5000038379_candida_lidongshanica_180604",
+      "records": 8512,
+      "species_id": "12",
+      "species_label": 12,
+      "species_name": "Kodamaea lidongshanica",
+      "tokens": 2670727,
+      "tree_tip_id": "Kodamaea_lidongshanica"
+    },
+    {
+      "clade_label": 3,
+      "clade_num_species": 61,
+      "local_label": "yHMPu5000038388_candida_inconspicua_170713",
+      "records": 7895,
+      "species_id": "609",
+      "species_label": 609,
+      "species_name": "Candida inconspicua",
+      "tokens": 2302026,
+      "tree_tip_id": "Candida_inconspicua"
+    },
+    {
+      "clade_label": 4,
+      "clade_num_species": 30,
+      "local_label": "yHMPu5000041836_candida_tenuis_160928",
+      "records": 5987,
+      "species_id": "385",
+      "species_label": 385,
+      "species_name": "Yamadazyma tenuis",
+      "tokens": 2381628,
+      "tree_tip_id": "Yamadazyma_tenuis"
+    }
+  ],
+  "source_dir": "data/packed",
+  "stats": {
+    "highcsi": {
+      "test": {
+        "records": 6159,
+        "tokens": 2251995
+      },
+      "train": {
+        "records": 603720,
+        "tokens": 219848891
+      },
+      "val": {
+        "records": 6210,
+        "tokens": 2250820
+      }
+    },
+    "pretrain": {
+      "test": {
+        "records": 61582,
+        "tokens": 25772531
+      },
+      "train": {
+        "records": 6037194,
+        "tokens": 2522147523
+      },
+      "val": {
+        "records": 62093,
+        "tokens": 25919901
+      }
+    },
+    "species_leftout": {
+      "test": {
+        "records": 40559,
+        "tokens": 12793863
+      }
+    }
+  },
+  "version": 1
+}
